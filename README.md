@@ -38,4 +38,4 @@ China (12.200 cursos trocados por IA) e UE (AI Act, Art. 4).
 
 ---
 
-Feito no ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-think)**.
+Feito no ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-think/)**.
