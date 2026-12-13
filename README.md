@@ -10,14 +10,14 @@ empoderamento é real, mas desigual (depende de quem usa e da tarefa).
 
 ## Página do projeto
 
-👉 **https://inematds.github.io/inemathink/** — landing + guia (o que é, a pesquisa por trás, os artefatos).
+👉 **https://linnoff88-dev.github.io/arckhe-think/** — landing + guia (o que é, a pesquisa por trás, os artefatos).
 
 ## Artefatos publicados
 
 | Artefato | O que é | Link |
 |---|---|---|
-| **Manifesto** | Página única, punchy, com os números de contraste | https://inematds.github.io/caminho-certo-da-ia-guia/ |
-| **Curso v2** | 2 trilhas, 3 módulos, 19 tópicos, camada de aprendizagem | https://inematds.github.io/caminho-certo-da-ia/ |
+| **Manifesto** | Página única, punchy, com os números de contraste | https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia-guia/ |
+| **Curso v2** | 2 trilhas, 3 módulos, 19 tópicos, camada de aprendizagem | https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia/ |
 | **Dossiê** | Base de evidência verificada (fontes + ressalvas) | [`dossie-caminho-certo-da-ia.md`](./dossie-caminho-certo-da-ia.md) |
 | **Manifesto (fonte)** | HTML-fonte do manifesto | [`manifesto.html`](./manifesto.html) |
 | **Gráficos** | Charts de IA/adoção/humanoides 2019-2030 | [`graficosfuturo/`](./graficosfuturo/) |
@@ -36,4 +36,4 @@ China (12.200 cursos trocados por IA) e UE (AI Act, Art. 4).
 
 ---
 
-Feito no ecossistema **[INEMA.CLUB](https://inema.club)**.
+Feito no ecossistema **[ARCKHÉ AI](https://arckhe)**.

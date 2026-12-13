@@ -1,6 +1,6 @@
 # Dossiê — "O Caminho Certo da IA"
 
-Base de evidência verificada para o conteúdo INEMA. Duas rodadas de pesquisa profunda
+Base de evidência verificada para o conteúdo ARCKHÉ AI. Duas rodadas de pesquisa profunda
 (fan-out + verificação adversarial 3 votos) + verificação manual dos números de manchete.
 Data de compilação: 2026-06-20.
 
@@ -184,7 +184,7 @@ o material deixa de ser opinião e passa a ter lastro institucional.
 
 ---
 
-## OS 2 EIXOS DO MODELO INEMA
+## OS 2 EIXOS DO MODELO ARCKHÉ AI
 
 **Eixo 1 · Alavancar com IA** (do material de 7 pontos do usuário):
 1. IA não é só pra técnico — toda área usa.

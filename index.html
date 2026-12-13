@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<!-- inemathink — landing+guia do projeto (padrão INEMA). Self-contained. -->
+<!-- inemathink — landing+guia do projeto (padrão ARCKHÉ AI). Self-contained. -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>inemathink — O Caminho Certo da IA</title>
+<title>inemathink — O Caminho Certo da IA — ARCKHÉ AI</title>
 <meta name="description" content="O laboratório de pesquisa por trás do manifesto e do curso 'O Caminho Certo da IA': qualificação real em IA, sem hype e sem medo, com dados verificados.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,12 +13,12 @@
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#6C67BD; --sky:#697B93;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -37,13 +38,13 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -73,7 +74,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:22px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.1rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .2em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -90,9 +91,9 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🧭</span> inemathink</a>
+  <a class="brand" href="#top">inemathink</a>
   <span class="sep">|</span>
-  <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+  <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
     <a class="sec" href="#pesquisa">A pesquisa</a>
@@ -100,7 +101,7 @@
     <a class="sec" href="#dados">Dados</a>
     <a class="sec" href="#guia">Como explorar</a>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/inemathink" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-think" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -109,11 +110,11 @@
   <div class="wrap">
     <div>
       <span class="chip">Laboratório de pesquisa · O Caminho Certo da IA</span>
-      <h1>inema<span class="amb">think</span></h1>
+      <h1>arckhe<span class="amb">think</span></h1>
       <p class="lead">O laboratório por trás do manifesto e do curso <b style="color:var(--txt)">"O Caminho Certo da IA"</b>: qualificação real em IA — sem hype e sem medo, com cada número ancorado em fonte.</p>
       <div class="cta">
-        <a class="btn" href="https://inematds.github.io/caminho-certo-da-ia-guia/" target="_blank" rel="noopener">Ver o manifesto</a>
-        <a class="btn ghost" href="https://inematds.github.io/caminho-certo-da-ia/" target="_blank" rel="noopener">Fazer o curso</a>
+        <a class="btn" href="https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia-guia/" target="_blank" rel="noopener">Ver o manifesto</a>
+        <a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia/" target="_blank" rel="noopener">Fazer o curso</a>
       </div>
     </div>
     <figure><img src="graficosfuturo/photo_5131914679939697630_x.jpg" alt="Gráfico: Evolução da IA — dados históricos vs projeções 2019-2030 (investimento, adoção empresarial, robôs humanoides, regulação)"></figure>
@@ -153,8 +154,8 @@
   <h2>O que saiu daqui</h2>
   <p class="sub">Três entregas públicas, da mais rápida à mais profunda.</p>
   <div class="grid g3">
-    <a class="card link" href="https://inematds.github.io/caminho-certo-da-ia-guia/" target="_blank" rel="noopener"><h3>📄 Manifesto</h3><p>Página única com a tese e os números de contraste (40% · 95% · +78M · 12.200).</p><span class="go">Abrir →</span></a>
-    <a class="card link" href="https://inematds.github.io/caminho-certo-da-ia/" target="_blank" rel="noopener"><h3>🎓 Curso v2</h3><p>2 trilhas, 3 módulos, 19 tópicos. Os 7 hábitos + as 12 habilidades, com camada de aprendizagem.</p><span class="go">Fazer o curso →</span></a>
+    <a class="card link" href="https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia-guia/" target="_blank" rel="noopener"><h3>📄 Manifesto</h3><p>Página única com a tese e os números de contraste (40% · 95% · +78M · 12.200).</p><span class="go">Abrir →</span></a>
+    <a class="card link" href="https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia/" target="_blank" rel="noopener"><h3>🎓 Curso v2</h3><p>2 trilhas, 3 módulos, 19 tópicos. Os 7 hábitos + as 12 habilidades, com camada de aprendizagem.</p><span class="go">Fazer o curso →</span></a>
     <a class="card link" href="dossie-caminho-certo-da-ia.md"><h3>📚 Dossiê</h3><p>A base de evidência verificada — toda afirmação com fonte e ressalva.</p><span class="go">Ler o dossiê →</span></a>
   </div>
 </div></section>
@@ -178,12 +179,12 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Tem 3 minutos? Leia o manifesto</h3>
     <p>A tese inteira numa página, com os 4 números de contraste e a frase-âncora.</p>
-    <p><a href="https://inematds.github.io/caminho-certo-da-ia-guia/" target="_blank" rel="noopener">inematds.github.io/caminho-certo-da-ia-guia →</a></p>
+    <p><a href="https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia-guia/" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia-guia →</a></p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
     <h3>Quer se qualificar? Faça o curso</h3>
     <p>2 trilhas (Alavancar com IA · Ser insubstituível), 19 tópicos, com progresso e plano de 4 semanas.</p>
-    <p><a href="https://inematds.github.io/caminho-certo-da-ia/" target="_blank" rel="noopener">inematds.github.io/caminho-certo-da-ia →</a></p>
+    <p><a href="https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia/" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-think/caminho-certo-da-ia →</a></p>
   </div></div>
   <div class="step"><div class="b">3</div><div>
     <h3>Quer conferir as fontes? Leia o dossiê</h3>
@@ -196,8 +197,8 @@
   <div class="wrap">
     <div class="pill">Deep research</div><div class="pill">Verificação adversarial</div><div class="pill">Gartner · MIT · NBER · METR · Princeton · WEF</div>
     <p style="margin-top:18px">inemathink · O Caminho Certo da IA ·
-      <a href="https://github.com/inematds/inemathink">github.com/inematds/inemathink</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-think">github.com/linnoff88-dev/arckhe-think</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
