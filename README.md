@@ -1,4 +1,4 @@
-# 🧭 inemathink — O Caminho Certo da IA
+# 🧭 arckhethink — O Caminho Certo da IA
 [![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-think/)
 
 
