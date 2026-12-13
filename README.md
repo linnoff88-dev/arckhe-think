@@ -1,4 +1,6 @@
 # 🧭 inemathink — O Caminho Certo da IA
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-think/)
+
 
 Laboratório de pesquisa por trás do manifesto e do curso **"O Caminho Certo da IA"**:
 qualificação real em IA, sem hype e sem medo. A tese — a causa raiz das falhas de IA não é o
