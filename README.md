@@ -1,5 +1,5 @@
 # 🧭 arckhethink — O Caminho Certo da IA
-[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-think/)
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-think/guia/)
 
 
 Laboratório de pesquisa por trás do manifesto e do curso **"O Caminho Certo da IA"**:
@@ -12,7 +12,7 @@ empoderamento é real, mas desigual (depende de quem usa e da tarefa).
 
 ## Página do projeto
 
-👉 **https://linnoff88-dev.github.io/arckhe-think/** — landing + guia (o que é, a pesquisa por trás, os artefatos).
+👉 **https://linnoff88-dev.github.io/arckhe-think/guia/** — landing + guia (o que é, a pesquisa por trás, os artefatos).
 
 ## Artefatos publicados
 
